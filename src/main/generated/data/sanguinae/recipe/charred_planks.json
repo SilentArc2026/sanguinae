@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "planks",
+  "ingredients": [
+    {
+      "tag": "sanguinae:charred_logs"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "sanguinae:charred_planks"
+  }
+}

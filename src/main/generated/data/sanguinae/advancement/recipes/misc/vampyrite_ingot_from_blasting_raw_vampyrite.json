@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_raw_vampyrite": {
+      "conditions": {
+        "items": [
+          {
+            "items": "sanguinae:raw_vampyrite"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "sanguinae:vampyrite_ingot_from_blasting_raw_vampyrite"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_raw_vampyrite"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "sanguinae:vampyrite_ingot_from_blasting_raw_vampyrite"
+    ]
+  }
+}

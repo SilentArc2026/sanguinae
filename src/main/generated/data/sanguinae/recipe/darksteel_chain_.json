@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "item": "sanguinae:darksteel_ingot"
+    },
+    "N": {
+      "item": "sanguinae:darksteel_nugget"
+    }
+  },
+  "pattern": [
+    "N",
+    "I",
+    "N"
+  ],
+  "result": {
+    "count": 1,
+    "id": "sanguinae:darksteel_chain"
+  }
+}

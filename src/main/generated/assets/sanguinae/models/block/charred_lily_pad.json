@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/lily_pad",
+  "textures": {
+    "texture": "sanguinae:block/charred_lily_pad"
+  }
+}

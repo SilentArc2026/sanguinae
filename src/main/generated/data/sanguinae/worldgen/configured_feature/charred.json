@@ -1,0 +1,28 @@
+{
+  "type": "sanguinae:charred_huge_fungus",
+  "config": {
+    "decor_state": {
+      "Name": "sanguinae:gloomlight"
+    },
+    "hat_state": {
+      "Name": "sanguinae:charred_wart_block"
+    },
+    "planted": false,
+    "replaceable_blocks": {
+      "type": "minecraft:matching_block_tag",
+      "tag": "minecraft:replaceable_by_trees"
+    },
+    "stem_state": {
+      "Name": "sanguinae:charred_log",
+      "Properties": {
+        "axis": "y"
+      }
+    },
+    "valid_base_block": {
+      "Name": "minecraft:grass_block",
+      "Properties": {
+        "snowy": "false"
+      }
+    }
+  }
+}

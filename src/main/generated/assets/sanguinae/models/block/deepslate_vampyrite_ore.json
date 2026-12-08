@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "sanguinae:block/deepslate_vampyrite_ore"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "sanguinae:vampyrite_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "sanguinae:vampyrite_ingot"
+  }
+}

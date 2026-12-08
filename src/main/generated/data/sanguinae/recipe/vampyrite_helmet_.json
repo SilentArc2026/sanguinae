@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "V": {
+      "item": "sanguinae:vampyrite_ingot"
+    }
+  },
+  "pattern": [
+    "VVV",
+    "V V"
+  ],
+  "result": {
+    "count": 1,
+    "id": "sanguinae:vampyrite_helmet"
+  }
+}

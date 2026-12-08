@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_deepslate_vampyrite_ore": {
+      "conditions": {
+        "items": [
+          {
+            "items": "sanguinae:deepslate_vampyrite_ore"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "sanguinae:vampyrite_ingot_from_blasting_deepslate_vampyrite_ore"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_deepslate_vampyrite_ore"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "sanguinae:vampyrite_ingot_from_blasting_deepslate_vampyrite_ore"
+    ]
+  }
+}

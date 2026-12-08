@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.25,
+  "group": "vampyrite_ingot",
+  "ingredient": {
+    "item": "sanguinae:vampyrite_ore"
+  },
+  "result": {
+    "id": "sanguinae:vampyrite_ingot"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/template_hanging_lantern",
+  "textures": {
+    "lantern": "sanguinae:block/darksteel_soul_lantern"
+  }
+}

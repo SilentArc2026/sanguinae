@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "sanguinae:block/darksteel_chain",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "sanguinae:block/darksteel_chain"
+    },
+    "axis=z": {
+      "model": "sanguinae:block/darksteel_chain",
+      "x": 90
+    }
+  }
+}

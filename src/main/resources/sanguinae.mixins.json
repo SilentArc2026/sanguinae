@@ -1,0 +1,22 @@
+{
+  "required": true,
+  "package": "sanguinae.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "PlayerEntityMixin",
+    "PlayerScreenHandlerMixin",
+    "ServerPlayerEntityMixin",
+    "ServerPlayNetworkHandlerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  },
+  "client": [
+    "HangingSignEditScreenMixin",
+    "client.CreativeInventoryScreenMixin",
+    "client.InventoryScreenMixin"
+  ]
+}

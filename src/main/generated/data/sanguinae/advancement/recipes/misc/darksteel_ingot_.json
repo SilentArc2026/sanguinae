@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_darksteel_ingot": {
+      "conditions": {
+        "items": [
+          {
+            "items": "sanguinae:darksteel_ingot"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "sanguinae:darksteel_ingot_"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_darksteel_ingot"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "sanguinae:darksteel_ingot_"
+    ]
+  }
+}

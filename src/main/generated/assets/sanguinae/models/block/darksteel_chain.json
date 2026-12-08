@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/chain",
+  "textures": {
+    "all": "sanguinae:block/darksteel_chain",
+    "particle": "sanguinae:block/darksteel_chain"
+  }
+}

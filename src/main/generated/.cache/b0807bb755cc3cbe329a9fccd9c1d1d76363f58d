@@ -1,0 +1,6 @@
+// 1.21.1	2026-12-07T19:20:38.0819908	Sanguinae/Tags for minecraft:block
+ee137f7c7a7b60d8ad014dee2b6485f67d5ea174 data\minecraft\tags\block\logs_that_burn.json
+5e8b665bcaa9866f5c42f6297a4d4be7be2d9bdb data\sanguinae\tags\block\charred_logs.json
+66d7eef256c723e550291d39c5adbf3cd0dd3a4c data\minecraft\tags\block\needs_iron_tool.json
+e4165a202e03f8e8c09d2c3abf0697ce2e9b78b1 data\minecraft\tags\block\needs_diamond_tool.json
+6e231cef5f30e4cb8d512ee5b64d6e8f55d2172b data\minecraft\tags\block\climbable.json

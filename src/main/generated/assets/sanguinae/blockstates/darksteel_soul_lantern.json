@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "sanguinae:block/darksteel_soul_lantern"
+    },
+    "hanging=true": {
+      "model": "sanguinae:block/darksteel_soul_lantern_hanging"
+    }
+  }
+}

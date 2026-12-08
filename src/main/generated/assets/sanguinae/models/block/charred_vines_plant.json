@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "sanguinae:block/charred_vines_plant"
+  }
+}

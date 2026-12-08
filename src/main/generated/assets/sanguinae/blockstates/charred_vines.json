@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "berries=false": {
+      "model": "sanguinae:block/charred_vines"
+    },
+    "berries=true": {
+      "model": "sanguinae:block/charred_vines_lit"
+    }
+  }
+}

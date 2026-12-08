@@ -1,0 +1,9 @@
+// 1.21.1	2026-12-07T19:20:38.0850345	Sanguinae/Tags for minecraft:item
+5e8b665bcaa9866f5c42f6297a4d4be7be2d9bdb data\sanguinae\tags\item\charred_logs.json
+abf158225590c1074701a90e2a99fe553305400e data\minecraft\tags\item\logs_that_burn.json
+49be592e6b63ca8e36c84ac072edbc7e18a3e6e4 data\minecraft\tags\item\planks.json
+92b949142772a36cb76a8bb3f4f2583e70a2abb7 data\minecraft\tags\item\trimmable_armor.json
+1ceb1eaeb946c916a00dcf5078982fc6c24c5ee7 data\minecraft\tags\item\enchantable\equippable.json
+a682a85450ab233e4cb389ca681000a9651d4e6f data\minecraft\tags\item\spears.json
+1ceb1eaeb946c916a00dcf5078982fc6c24c5ee7 data\minecraft\tags\item\enchantable\armor.json
+1ceb1eaeb946c916a00dcf5078982fc6c24c5ee7 data\minecraft\tags\item\enchantable\durability.json
