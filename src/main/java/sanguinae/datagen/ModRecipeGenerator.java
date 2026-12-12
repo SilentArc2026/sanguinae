@@ -106,6 +106,28 @@ public class ModRecipeGenerator extends FabricRecipeProvider {
                 ModItems.CHARRED_BOAT,
                 ModItems.CHARRED_CHEST_BOAT
         );
+        generateWoodSetRecipes(
+                exporter,
+                ModTags.Items.CRIMSON_WISTERIA_LOGS,
+                ModBlocks.CRIMSON_WISTERIA_LOG,
+                ModBlocks.STRIPPED_CRIMSON_WISTERIA_LOG,
+                ModBlocks.CRIMSON_WISTERIA_WOOD,
+                ModBlocks.STRIPPED_CRIMSON_WISTERIA_WOOD,
+                ModBlocks.CRIMSON_WISTERIA_PLANKS,
+                ModBlocks.CRIMSON_WISTERIA_STAIRS,
+                ModBlocks.CRIMSON_WISTERIA_SLAB,
+                ModBlocks.CRIMSON_WISTERIA_FENCE,
+                ModBlocks.CRIMSON_WISTERIA_FENCE_GATE,
+                ModBlocks.CRIMSON_WISTERIA_DOOR,
+                ModBlocks.CRIMSON_WISTERIA_TRAPDOOR,
+                ModBlocks.CRIMSON_WISTERIA_PRESSURE_PLATE,
+                ModBlocks.CRIMSON_WISTERIA_BUTTON,
+                ModBlocks.CRIMSON_WISTERIA_SIGN,
+                ModBlocks.CRIMSON_WISTERIA_WALL_SIGN,
+                ModItems.CRIMSON_WISTERIA_HANGING_SIGN,
+                ModItems.CRIMSON_WISTERIA_BOAT,
+                ModItems.CRIMSON_WISTERIA_CHEST_BOAT
+        );
         offerSpearRecipe(exporter, ModItems.VAMPYRITE_SPEAR, ModItems.VAMPYRITE_INGOT);
         offerSpearRecipe(exporter, ModItems.DARKSTEEL_PIKE, ModItems.DARKSTEEL_INGOT);
 

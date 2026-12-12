@@ -1,7 +1,9 @@
-// 1.21.1	2026-12-07T19:20:38.0865565	Sanguinae/
+// 1.21.1	2026-12-12T16:53:49.3631191	Sanguinae/
 bb5340983dad79b5e48a19e9ef609f6215f3e884 data\sanguinae\worldgen\placed_feature\vampyrite_ore_placed.json
 ecb4ca7d07b373b65c97ded7e1a15056a8474721 data\sanguinae\worldgen\placed_feature\charred_placed.json
 f3ceb5903cc5d96aac422059ad21ce319768e9e0 data\sanguinae\worldgen\configured_feature\charred.json
+6db9cbd749b95f2fb3842afb3c60d3418cf1b530 data\sanguinae\worldgen\placed_feature\crimson_wisteria_placed.json
 fe4197854fa078ef609ffc3df874359734aa2eef data\sanguinae\worldgen\configured_feature\vampyrite_ore.json
 17cdaf8564e33098bcb26dd8cb2d7bb5b0b079f0 data\sanguinae\worldgen\configured_feature\darksteel_ore.json
+5cf10ba60a3092c09995276e29ebdb7f357eedf6 data\sanguinae\worldgen\configured_feature\crimson_wisteria.json
 37b38c3eb0a0d1cdb14d512289a83d7ae4684bd2 data\sanguinae\worldgen\placed_feature\darksteel_ore_placed.json

@@ -77,19 +77,12 @@ public class ModModelProvider extends FabricModelProvider {
         charredPool.pressurePlate(ModBlocks.CHARRED_PRESSURE_PLATE);
         charredPool.fence(ModBlocks.CHARRED_FENCE);
         charredPool.fenceGate(ModBlocks.CHARRED_FENCE_GATE);
-
-        // Logs & Wood
         blockStateModelGenerator.registerLog(ModBlocks.CHARRED_LOG).log(ModBlocks.CHARRED_LOG).wood(ModBlocks.CHARRED_WOOD);
         blockStateModelGenerator.registerLog(ModBlocks.STRIPPED_CHARRED_LOG).log(ModBlocks.STRIPPED_CHARRED_LOG).wood(ModBlocks.STRIPPED_CHARRED_WOOD);
-
-        // Door, Trapdoor, Wart Block, Fungus, Potted Fungus
         blockStateModelGenerator.registerDoor(ModBlocks.CHARRED_DOOR);
         blockStateModelGenerator.registerTrapdoor(ModBlocks.CHARRED_TRAPDOOR);
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.CHARRED_WART_BLOCK);
         blockStateModelGenerator.registerFlowerPotPlant(ModBlocks.CHARRED_FUNGUS, ModBlocks.POTTED_CHARRED_FUNGUS, BlockStateModelGenerator.TintType.NOT_TINTED);
-
-
-        // 0. Standing & Wall Signs (uses charred_planks as the particle texture)
         Identifier signModelId = Models.PARTICLE.upload(
                 ModBlocks.CHARRED_SIGN,
                 TextureMap.particle(ModBlocks.CHARRED_PLANKS),
@@ -101,8 +94,6 @@ public class ModModelProvider extends FabricModelProvider {
         blockStateModelGenerator.blockStateCollector.accept(
                 BlockStateModelGenerator.createSingletonBlockState(ModBlocks.CHARRED_WALL_SIGN, signModelId)
         );
-
-        // 1. Hanging Signs (uses stripped_charred_log as the particle texture)
         Identifier hangingSignModelId = Models.PARTICLE.upload(
                 ModBlocks.CHARRED_HANGING_SIGN,
                 TextureMap.particle(ModBlocks.STRIPPED_CHARRED_LOG),
@@ -114,8 +105,6 @@ public class ModModelProvider extends FabricModelProvider {
         blockStateModelGenerator.blockStateCollector.accept(
                 BlockStateModelGenerator.createSingletonBlockState(ModBlocks.CHARRED_HANGING_WALL_SIGN, hangingSignModelId)
         );
-
-        // 2. Charred Lily Pad
         Identifier lilyPadModelId = LILY_PAD_TEMPLATE.upload(
                 ModBlocks.CHARRED_LILY_PAD,
                 TextureMap.texture(ModBlocks.CHARRED_LILY_PAD),
@@ -124,9 +113,64 @@ public class ModModelProvider extends FabricModelProvider {
         blockStateModelGenerator.blockStateCollector.accept(
                 BlockStateModelGenerator.createSingletonBlockState(ModBlocks.CHARRED_LILY_PAD, lilyPadModelId)
         );
-
-        // 3. Charred Vines & Plant
         registerCaveVines(blockStateModelGenerator, ModBlocks.CHARRED_VINES, ModBlocks.CHARRED_VINES_PLANT);
+
+        // Crimson Wisteria Wood Set (Planks, Stairs, Slab, Button, Pressure Plate, Fence, Fence Gate)
+        BlockStateModelGenerator.BlockTexturePool crimsonWisteriaPool = blockStateModelGenerator.registerCubeAllModelTexturePool(ModBlocks.CRIMSON_WISTERIA_PLANKS);
+        crimsonWisteriaPool.stairs(ModBlocks.CRIMSON_WISTERIA_STAIRS);
+        crimsonWisteriaPool.slab(ModBlocks.CRIMSON_WISTERIA_SLAB);
+        crimsonWisteriaPool.button(ModBlocks.CRIMSON_WISTERIA_BUTTON);
+        crimsonWisteriaPool.pressurePlate(ModBlocks.CRIMSON_WISTERIA_PRESSURE_PLATE);
+        crimsonWisteriaPool.fence(ModBlocks.CRIMSON_WISTERIA_FENCE);
+        crimsonWisteriaPool.fenceGate(ModBlocks.CRIMSON_WISTERIA_FENCE_GATE);
+        blockStateModelGenerator.registerLog(ModBlocks.CRIMSON_WISTERIA_LOG).log(ModBlocks.CRIMSON_WISTERIA_LOG).wood(ModBlocks.CRIMSON_WISTERIA_WOOD);
+        blockStateModelGenerator.registerLog(ModBlocks.STRIPPED_CRIMSON_WISTERIA_LOG).log(ModBlocks.STRIPPED_CRIMSON_WISTERIA_LOG).wood(ModBlocks.STRIPPED_CRIMSON_WISTERIA_WOOD);
+        blockStateModelGenerator.registerDoor(ModBlocks.CRIMSON_WISTERIA_DOOR);
+        blockStateModelGenerator.registerTrapdoor(ModBlocks.CRIMSON_WISTERIA_TRAPDOOR);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.CRIMSON_WISTERIA_LEAVES);
+        Identifier crimsonWisteriaSignModelId = Models.PARTICLE.upload(
+                ModBlocks.CRIMSON_WISTERIA_SIGN,
+                TextureMap.particle(ModBlocks.CRIMSON_WISTERIA_PLANKS),
+                blockStateModelGenerator.modelCollector
+        );
+        blockStateModelGenerator.blockStateCollector.accept(
+                BlockStateModelGenerator.createSingletonBlockState(ModBlocks.CRIMSON_WISTERIA_SIGN, crimsonWisteriaSignModelId)
+        );
+        blockStateModelGenerator.blockStateCollector.accept(
+                BlockStateModelGenerator.createSingletonBlockState(ModBlocks.CRIMSON_WISTERIA_WALL_SIGN, crimsonWisteriaSignModelId)
+        );
+        Identifier crimsonWisteriaHangingSignModelId = Models.PARTICLE.upload(
+                ModBlocks.CRIMSON_WISTERIA_HANGING_SIGN,
+                TextureMap.particle(ModBlocks.STRIPPED_CRIMSON_WISTERIA_LOG),
+                blockStateModelGenerator.modelCollector
+        );
+        blockStateModelGenerator.blockStateCollector.accept(
+                BlockStateModelGenerator.createSingletonBlockState(ModBlocks.CRIMSON_WISTERIA_HANGING_SIGN, crimsonWisteriaHangingSignModelId)
+        );
+        blockStateModelGenerator.blockStateCollector.accept(
+                BlockStateModelGenerator.createSingletonBlockState(ModBlocks.CRIMSON_WISTERIA_HANGING_WALL_SIGN, crimsonWisteriaHangingSignModelId)
+        );
+
+        Identifier vineHeadModel = Models.CROSS.upload(
+                ModBlocks.CRIMSON_WISTERIA_VINE_HEAD,
+                TextureMap.cross(ModBlocks.CRIMSON_WISTERIA_VINE_HEAD),
+                blockStateModelGenerator.modelCollector
+        );
+        blockStateModelGenerator.blockStateCollector.accept(
+                BlockStateModelGenerator.createSingletonBlockState(ModBlocks.CRIMSON_WISTERIA_VINE_HEAD, vineHeadModel)
+        );
+        Identifier vineBodyModel = Models.CROSS.upload(
+                ModBlocks.CRIMSON_WISTERIA_VINE_BODY,
+                TextureMap.cross(ModBlocks.CRIMSON_WISTERIA_VINE_BODY),
+                blockStateModelGenerator.modelCollector
+        );
+        blockStateModelGenerator.blockStateCollector.accept(
+                BlockStateModelGenerator.createSingletonBlockState(ModBlocks.CRIMSON_WISTERIA_VINE_BODY, vineBodyModel)
+        );
+
+
+        blockStateModelGenerator.registerTintableCross(ModBlocks.CRIMSON_WISTERIA_SAPLING, BlockStateModelGenerator.TintType.NOT_TINTED);
+
 
 
 
@@ -222,6 +266,8 @@ public class ModModelProvider extends FabricModelProvider {
         // Boats & Berries
         itemModelGenerator.register(ModItems.CHARRED_BOAT, Models.GENERATED);
         itemModelGenerator.register(ModItems.CHARRED_CHEST_BOAT, Models.GENERATED);
+        itemModelGenerator.register(ModItems.CRIMSON_WISTERIA_BOAT, Models.GENERATED);
+        itemModelGenerator.register(ModItems.CRIMSON_WISTERIA_CHEST_BOAT, Models.GENERATED);
         itemModelGenerator.register(ModItems.GLOOM_BERRIES, Models.GENERATED);
 
         // Bracers & Chain Fishnets
@@ -238,6 +284,11 @@ public class ModModelProvider extends FabricModelProvider {
 
         itemModelGenerator.register(ModItems.CHARRED_SIGN, Models.GENERATED);
         itemModelGenerator.register(ModItems.CHARRED_HANGING_SIGN, Models.GENERATED);
+        itemModelGenerator.register(ModItems.CRIMSON_WISTERIA_SIGN, Models.GENERATED);
+        itemModelGenerator.register(ModItems.CRIMSON_WISTERIA_HANGING_SIGN, Models.GENERATED);
+
+        itemModelGenerator.register(ModItems.CRIMSON_WISTERIA_FLOWER, Models.GENERATED);
+
 
 
 

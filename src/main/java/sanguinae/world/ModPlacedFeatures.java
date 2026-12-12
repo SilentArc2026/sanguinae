@@ -17,6 +17,7 @@ public class ModPlacedFeatures {
 
 
     public static final RegistryKey<PlacedFeature> CHARRED_PLACED_KEY = registerKey("charred_placed");
+    public static final RegistryKey<PlacedFeature> CRIMSON_WISTERIA_PLACED_KEY = registerKey("crimson_wisteria_placed");
 
     public static final RegistryKey<PlacedFeature> VAMPYRITE_ORE_PLACED_KEY = registerKey("vampyrite_ore_placed");
     public static final RegistryKey<PlacedFeature> DARKSTEEL_ORE_PLACED_KEY = registerKey("darksteel_ore_placed");
@@ -28,6 +29,9 @@ public class ModPlacedFeatures {
         register(context, CHARRED_PLACED_KEY, configuredFeatureRegistryEntryLookup.getOrThrow(ModConfiguredFeatures.CHARRED_KEY),
                 VegetationPlacedFeatures.treeModifiersWithWouldSurvive(
                         PlacedFeatures.createCountExtraModifier(1, 0.1f, 2), ModBlocks.CHARRED_FUNGUS));
+        register(context, CRIMSON_WISTERIA_PLACED_KEY, configuredFeatureRegistryEntryLookup.getOrThrow(ModConfiguredFeatures.CRIMSON_WISTERIA_KEY),
+                VegetationPlacedFeatures.treeModifiersWithWouldSurvive(
+                        PlacedFeatures.createCountExtraModifier(1, 0.1f, 2), ModBlocks.CRIMSON_WISTERIA_SAPLING));
         register(context, VAMPYRITE_ORE_PLACED_KEY, configuredFeatureRegistryEntryLookup.getOrThrow(ModConfiguredFeatures.VAMPYRITE_ORE_KEY),
                 ModOrePlacement.modifiersWithCount(10,
                         HeightRangePlacementModifier.uniform(YOffset.fixed(-80), YOffset.fixed(80))));

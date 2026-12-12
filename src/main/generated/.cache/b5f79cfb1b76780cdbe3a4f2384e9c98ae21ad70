@@ -1,9 +1,29 @@
-// 1.21.1	2026-12-07T19:20:38.0850345	Sanguinae/Tags for minecraft:item
+// 1.21.1	2026-12-12T16:53:49.3600595	Sanguinae/Tags for minecraft:item
+fcb880c760c2686da1ceda4bd39fb7d86c74163a data\minecraft\tags\item\planks.json
+3716c6e3d5877c6ff1d369d8cec25c96c3267e10 data\minecraft\tags\item\shovels.json
+0261c77c80a39e39570ed00f33a29e43e0f66906 data\minecraft\tags\item\axes.json
+1feba705d0b95163fe214178e0620aec031f6e95 data\minecraft\tags\item\enchantable\weapon.json
+ebf5736cfc271c6a12ed6024236804903c1aae96 data\minecraft\tags\item\foot_armor.json
+2666cfd19d249b172d12c3d5e90cbf581fe6deb2 data\minecraft\tags\item\hoes.json
+ddd40b899d1fd41915f3a420d571d1c76adc52c8 data\minecraft\tags\item\enchantable\mining.json
+425c7f613b4be109f5214438387d8b55c5fa7260 data\minecraft\tags\item\trimmable_armor.json
+417355d7be0876d1dc5f9433c4c1e5271098d58d data\minecraft\tags\item\enchantable\sword.json
+0ecff535bb2b7327c1c1fac6ad997227a6c31814 data\minecraft\tags\item\enchantable\leg_armor.json
+1dcda21768390e0dd7a8e2ebaef7e93402bb1a73 data\minecraft\tags\item\enchantable\durability.json
 5e8b665bcaa9866f5c42f6297a4d4be7be2d9bdb data\sanguinae\tags\item\charred_logs.json
-abf158225590c1074701a90e2a99fe553305400e data\minecraft\tags\item\logs_that_burn.json
-49be592e6b63ca8e36c84ac072edbc7e18a3e6e4 data\minecraft\tags\item\planks.json
-92b949142772a36cb76a8bb3f4f2583e70a2abb7 data\minecraft\tags\item\trimmable_armor.json
-1ceb1eaeb946c916a00dcf5078982fc6c24c5ee7 data\minecraft\tags\item\enchantable\equippable.json
+ddd40b899d1fd41915f3a420d571d1c76adc52c8 data\minecraft\tags\item\enchantable\mining_loot.json
+1feba705d0b95163fe214178e0620aec031f6e95 data\minecraft\tags\item\enchantable\sharp_weapon.json
+42575d0343b620d924b76bddb92faf045ba19ada data\minecraft\tags\item\enchantable\chest_armor.json
+42575d0343b620d924b76bddb92faf045ba19ada data\minecraft\tags\item\chest_armor.json
+ebf5736cfc271c6a12ed6024236804903c1aae96 data\minecraft\tags\item\enchantable\foot_armor.json
+c442beb92014d1067ac8694d28ce17c3c07dc55f data\minecraft\tags\item\pickaxes.json
+c528a3219c9347c0ef91b0cb3fb322cb2de93673 data\minecraft\tags\item\logs_that_burn.json
+417355d7be0876d1dc5f9433c4c1e5271098d58d data\minecraft\tags\item\swords.json
+0ecff535bb2b7327c1c1fac6ad997227a6c31814 data\minecraft\tags\item\leg_armor.json
+bc40ac1d773fb82f491b004ab698ad2a61e0455f data\minecraft\tags\item\enchantable\fire_aspect.json
+12cdcc828727a391e8aaf616663ea64b8e4043e0 data\sanguinae\tags\item\crimson_wisteria_logs.json
+411a4725057793c79caf5540c1d4926cefa8142d data\minecraft\tags\item\head_armor.json
 a682a85450ab233e4cb389ca681000a9651d4e6f data\minecraft\tags\item\spears.json
-1ceb1eaeb946c916a00dcf5078982fc6c24c5ee7 data\minecraft\tags\item\enchantable\armor.json
-1ceb1eaeb946c916a00dcf5078982fc6c24c5ee7 data\minecraft\tags\item\enchantable\durability.json
+3b982bf45a9177c696c9928a1cf0fd358a0221f5 data\minecraft\tags\item\enchantable\equippable.json
+411a4725057793c79caf5540c1d4926cefa8142d data\minecraft\tags\item\enchantable\head_armor.json
+3b982bf45a9177c696c9928a1cf0fd358a0221f5 data\minecraft\tags\item\enchantable\armor.json

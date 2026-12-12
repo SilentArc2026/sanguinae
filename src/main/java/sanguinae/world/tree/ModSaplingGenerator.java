@@ -14,4 +14,10 @@ public class ModSaplingGenerator {
             Optional.of(ModConfiguredFeatures.CHARRED_KEY),
             Optional.empty()
     );
+    public static final SaplingGenerator CRIMSON_WISTERIA = new SaplingGenerator(
+            Identifier.of(Sanguinae.MOD_ID, "charred").toString(),
+            Optional.empty(),
+            Optional.of(ModConfiguredFeatures.CRIMSON_WISTERIA_KEY),
+            Optional.empty()
+    );
 }

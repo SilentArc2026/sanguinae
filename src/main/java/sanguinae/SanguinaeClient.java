@@ -40,6 +40,12 @@ public class SanguinaeClient implements ClientModInitializer {
         BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.CHARRED_VINES, RenderLayer.getCutout());
         BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.CHARRED_VINES_PLANT, RenderLayer.getCutout());
         BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.POTTED_CHARRED_FUNGUS, RenderLayer.getCutout());
+        BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.CRIMSON_WISTERIA_TRAPDOOR, RenderLayer.getCutout());
+        BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.CRIMSON_WISTERIA_DOOR, RenderLayer.getCutout());
+        BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.CRIMSON_WISTERIA_SAPLING, RenderLayer.getCutout());
+        BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.CRIMSON_WISTERIA_VINE_HEAD, RenderLayer.getCutout());
+        BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.CRIMSON_WISTERIA_VINE_BODY, RenderLayer.getCutout());
+        BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.CRIMSON_WISTERIA_LEAVES, RenderLayer.getCutout());
         BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.DARKSTEEL_DOOR, RenderLayer.getCutout());
         BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.DARKSTEEL_TRAPDOOR, RenderLayer.getCutout());
         BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.DARKSTEEL_BARS, RenderLayer.getCutout());
@@ -48,9 +54,10 @@ public class SanguinaeClient implements ClientModInitializer {
         BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.DARKSTEEL_CHAIN, RenderLayer.getCutout());
         BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.CHARRED_LILY_PAD, RenderLayer.getCutout());
 
-        TexturedRenderLayers.SIGN_TYPE_TEXTURES.put(ModWoodTypes.CHARRED, TexturedRenderLayers.getSignTextureId(ModWoodTypes.CHARRED));
+        TexturedRenderLayers.SIGN_TYPE_TEXTURES.put(ModWoodTypes.CRIMSON_WISTERIA, TexturedRenderLayers.getSignTextureId(ModWoodTypes.CRIMSON_WISTERIA));
 
         TerraformBoatClientHelper.registerModelLayers(ModBoats.CHARRED_BOAT_ID, false);
+        TerraformBoatClientHelper.registerModelLayers(ModBoats.CRIMSON_WISTERIA_BOAT_ID, false);
 
 
 

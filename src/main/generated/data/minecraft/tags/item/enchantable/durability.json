@@ -1,5 +1,13 @@
 {
   "values": [
+    "sanguinae:darksteel_helmet",
+    "sanguinae:darksteel_chestplate",
+    "sanguinae:darksteel_leggings",
+    "sanguinae:darksteel_boots",
+    "sanguinae:vampyrite_helmet",
+    "sanguinae:vampyrite_chestplate",
+    "sanguinae:vampyrite_leggings",
+    "sanguinae:vampyrite_boots",
     "sanguinae:leather_bracers",
     "sanguinae:chain_fishnets",
     "sanguinae:iron_bracers",
@@ -8,6 +16,18 @@
     "sanguinae:netherite_bracers",
     "sanguinae:copper_bracers",
     "sanguinae:vampyrite_bracers",
-    "sanguinae:darksteel_bracers"
+    "sanguinae:darksteel_bracers",
+    "sanguinae:darksteel_dagger",
+    "sanguinae:vampyrite_sword",
+    "sanguinae:vampyrite_spear",
+    "sanguinae:darksteel_pike",
+    "sanguinae:darksteel_pickaxe",
+    "sanguinae:vampyrite_pickaxe",
+    "sanguinae:darksteel_hatchet",
+    "sanguinae:vampyrite_axe",
+    "sanguinae:darksteel_spade",
+    "sanguinae:vampyrite_shovel",
+    "sanguinae:darksteel_trowel",
+    "sanguinae:vampyrite_hoe"
   ]
 }

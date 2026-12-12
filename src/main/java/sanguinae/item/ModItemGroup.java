@@ -52,6 +52,9 @@ public class ModItemGroup {
 
                         entries.add(ModItems.CHARRED_BOAT);
                         entries.add(ModItems.CHARRED_CHEST_BOAT);
+
+                        entries.add(ModItems.CRIMSON_WISTERIA_BOAT);
+                        entries.add(ModItems.CRIMSON_WISTERIA_CHEST_BOAT);
                     }).build());
 
     public static final ItemGroup SANGUINAE_RESOURCES = Registry.register(Registries.ITEM_GROUP,
@@ -80,6 +83,17 @@ public class ModItemGroup {
                         entries.add(ModBlocks.CHARRED_SIGN);
                         entries.add(ModBlocks.CHARRED_HANGING_SIGN);
 
+                        entries.add(ModBlocks.CRIMSON_WISTERIA_STAIRS);
+                        entries.add(ModBlocks.CRIMSON_WISTERIA_SLAB);
+                        entries.add(ModBlocks.CRIMSON_WISTERIA_BUTTON);
+                        entries.add(ModBlocks.CRIMSON_WISTERIA_PRESSURE_PLATE);
+                        entries.add(ModBlocks.CRIMSON_WISTERIA_FENCE);
+                        entries.add(ModBlocks.CRIMSON_WISTERIA_FENCE_GATE);
+                        entries.add(ModBlocks.CRIMSON_WISTERIA_DOOR);
+                        entries.add(ModBlocks.CRIMSON_WISTERIA_TRAPDOOR);
+                        entries.add(ModBlocks.CRIMSON_WISTERIA_SIGN);
+                        entries.add(ModBlocks.CRIMSON_WISTERIA_HANGING_SIGN);
+
                         entries.add(ModBlocks.DARKSTEEL_DOOR);
                         entries.add(ModBlocks.DARKSTEEL_TRAPDOOR);
                         entries.add(ModBlocks.DARKSTEEL_BARS);
@@ -100,6 +114,15 @@ public class ModItemGroup {
                         entries.add(ModBlocks.STRIPPED_CHARRED_LOG);
                         entries.add(ModBlocks.STRIPPED_CHARRED_WOOD);
                         entries.add(ModBlocks.CHARRED_PLANKS);
+
+                        entries.add(ModItems.CRIMSON_WISTERIA_FLOWER);
+                        entries.add(ModBlocks.CRIMSON_WISTERIA_SAPLING);
+                        entries.add(ModBlocks.CRIMSON_WISTERIA_LEAVES);
+                        entries.add(ModBlocks.CRIMSON_WISTERIA_LOG);
+                        entries.add(ModBlocks.CRIMSON_WISTERIA_WOOD);
+                        entries.add(ModBlocks.STRIPPED_CRIMSON_WISTERIA_LOG);
+                        entries.add(ModBlocks.STRIPPED_CRIMSON_WISTERIA_WOOD);
+                        entries.add(ModBlocks.CRIMSON_WISTERIA_PLANKS);
 
                         entries.add(ModBlocks.Vampyrite_Ore);
                         entries.add(ModBlocks.Deepslate_Vampyrite_Ore);

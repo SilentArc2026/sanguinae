@@ -21,10 +21,12 @@ public class ModBlockTagProvider extends FabricTagProvider.BlockTagProvider {
         getOrCreateTagBuilder(BlockTags.NEEDS_DIAMOND_TOOL)
                 .add(ModBlocks.DARKSTEEL_ORE, ModBlocks.DEEPSLATE_DARKSTEEL_ORE, ModBlocks.DARKSTEEL_BLOCK, ModBlocks.DARKSTEEL_DOOR, ModBlocks.DARKSTEEL_TRAPDOOR);
         getOrCreateTagBuilder(BlockTags.CLIMBABLE)
-                .add(ModBlocks.CHARRED_VINES, ModBlocks.CHARRED_VINES_PLANT);
+                .add(ModBlocks.CHARRED_VINES, ModBlocks.CHARRED_VINES_PLANT, ModBlocks.CRIMSON_WISTERIA_VINE_BODY, ModBlocks.CRIMSON_WISTERIA_VINE_HEAD);
         getOrCreateTagBuilder(ModTags.Blocks.CHARRED_LOGS)
                 .add(ModBlocks.CHARRED_LOG, ModBlocks.CHARRED_WOOD, ModBlocks.STRIPPED_CHARRED_LOG, ModBlocks.STRIPPED_CHARRED_WOOD);
+        getOrCreateTagBuilder(ModTags.Blocks.CRIMSON_WISTERIA_LOGS)
+                .add(ModBlocks.CRIMSON_WISTERIA_LOG, ModBlocks.STRIPPED_CRIMSON_WISTERIA_LOG, ModBlocks.CRIMSON_WISTERIA_WOOD, ModBlocks.STRIPPED_CRIMSON_WISTERIA_WOOD);
         getOrCreateTagBuilder(BlockTags.LOGS_THAT_BURN)
-                .add(ModBlocks.CHARRED_WOOD, ModBlocks.STRIPPED_CHARRED_LOG, ModBlocks.STRIPPED_CHARRED_WOOD, ModBlocks.CHARRED_LOG);
+                .add(ModBlocks.CHARRED_WOOD, ModBlocks.STRIPPED_CHARRED_LOG, ModBlocks.STRIPPED_CHARRED_WOOD, ModBlocks.CHARRED_LOG, ModBlocks.CRIMSON_WISTERIA_LOG, ModBlocks.STRIPPED_CRIMSON_WISTERIA_LOG, ModBlocks.CRIMSON_WISTERIA_WOOD, ModBlocks.STRIPPED_CRIMSON_WISTERIA_WOOD);
     }
 }

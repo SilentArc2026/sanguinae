@@ -11,6 +11,8 @@ public class ModTags {
     public static class Blocks {
         public static final TagKey<Block> CHARRED_LOGS =
                 createBlockTag("charred_logs");
+        public static final TagKey<Block> CRIMSON_WISTERIA_LOGS =
+                createBlockTag("crimson_wisteria_logs");
 
         private static TagKey<Block> createBlockTag(String name) {
             return TagKey.of(RegistryKeys.BLOCK, Identifier.of(Sanguinae.MOD_ID, name));
@@ -22,6 +24,7 @@ public class ModTags {
 
     public static class Items {
         public static final TagKey<Item> CHARRED_LOGS = createItemTag("charred_logs");
+        public static final TagKey<Item> CRIMSON_WISTERIA_LOGS = createItemTag("crimson_wisteria_logs");
 
         public static TagKey<Item> createItemTag(String name) {
             return TagKey.of(RegistryKeys.ITEM, Identifier.of(Sanguinae.MOD_ID, name));

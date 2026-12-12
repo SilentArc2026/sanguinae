@@ -4,7 +4,6 @@ import com.blackgear.vanillabackport.common.level.items.spear.SpearItem;
 import com.terraformersmc.terraform.boat.api.item.TerraformBoatItemHelper;
 import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroupEntries;
 import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
-import net.minecraft.component.type.FoodComponent;
 import net.minecraft.item.*;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
@@ -72,6 +71,9 @@ public class ModItems {
             new ArmorItem(ModArmorMaterials.VAMPYRITE, ArmorItem.Type.BOOTS,
                     new Item.Settings().maxDamage(ArmorItem.Type.BOOTS.getMaxDamage(35))));
 
+    public static final Item CRIMSON_WISTERIA_FLOWER = registerItem("crimson_wisteria_flower",
+            new AliasedBlockItem(ModBlocks.CRIMSON_WISTERIA_VINE_HEAD, new Item.Settings()));
+
 
     public static final Item CHARRED_BOAT = TerraformBoatItemHelper.registerBoatItem(ModBoats.CHARRED_BOAT_ID, ModBoats.CHARRED_BOAT_KEY, false);
     public static final Item CHARRED_CHEST_BOAT = TerraformBoatItemHelper.registerBoatItem(ModBoats.CHARRED_CHEST_BOAT_ID, ModBoats.CHARRED_BOAT_KEY, true);
@@ -80,6 +82,14 @@ public class ModItems {
             new SignItem(new Item.Settings().maxCount(16), ModBlocks.CHARRED_SIGN, ModBlocks.CHARRED_WALL_SIGN));
     public static final Item CHARRED_HANGING_SIGN = registerItem("charred_hanging_sign",
             new HangingSignItem(ModBlocks.CHARRED_HANGING_SIGN, ModBlocks.CHARRED_HANGING_WALL_SIGN, new Item.Settings().maxCount(16)));
+
+    public static final Item CRIMSON_WISTERIA_BOAT = TerraformBoatItemHelper.registerBoatItem(ModBoats.CRIMSON_WISTERIA_BOAT_ID, ModBoats.CRIMSON_WISTERIA_BOAT_KEY, false);
+    public static final Item CRIMSON_WISTERIA_CHEST_BOAT = TerraformBoatItemHelper.registerBoatItem(ModBoats.CRIMSON_WISTERIA_CHEST_BOAT_ID, ModBoats.CRIMSON_WISTERIA_BOAT_KEY, true);
+
+    public static final Item CRIMSON_WISTERIA_SIGN = registerItem("crimson_wisteria_sign",
+            new SignItem(new Item.Settings().maxCount(16), ModBlocks.CRIMSON_WISTERIA_SIGN, ModBlocks.CRIMSON_WISTERIA_WALL_SIGN));
+    public static final Item CRIMSON_WISTERIA_HANGING_SIGN = registerItem("crimson_wisteria_hanging_sign",
+            new HangingSignItem(ModBlocks.CRIMSON_WISTERIA_HANGING_SIGN, ModBlocks.CRIMSON_WISTERIA_HANGING_WALL_SIGN, new Item.Settings().maxCount(16)));
 
     public static final Item DARKSTEEL_HORSE_ARMOR = registerItem("darksteel_horse_armor",
             new AnimalArmorItem(ModArmorMaterials.DARKSTEEL, AnimalArmorItem.Type.EQUESTRIAN, false, new Item.Settings().maxCount(1)));

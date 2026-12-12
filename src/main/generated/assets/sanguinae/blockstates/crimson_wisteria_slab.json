@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "sanguinae:block/crimson_wisteria_slab"
+    },
+    "type=double": {
+      "model": "sanguinae:block/crimson_wisteria_planks"
+    },
+    "type=top": {
+      "model": "sanguinae:block/crimson_wisteria_slab_top"
+    }
+  }
+}

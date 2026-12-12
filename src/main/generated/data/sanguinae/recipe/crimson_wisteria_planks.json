@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "planks",
+  "ingredients": [
+    {
+      "tag": "sanguinae:crimson_wisteria_logs"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "sanguinae:crimson_wisteria_planks"
+  }
+}

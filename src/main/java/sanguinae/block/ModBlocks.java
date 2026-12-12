@@ -5,6 +5,7 @@ import com.terraformersmc.terraform.sign.api.block.TerraformSignBlock;
 import com.terraformersmc.terraform.sign.api.block.TerraformWallHangingSignBlock;
 import com.terraformersmc.terraform.sign.api.block.TerraformWallSignBlock;
 import net.minecraft.block.*;
+import net.minecraft.block.piston.PistonBehavior;
 import net.minecraft.item.BlockItem;
 import net.minecraft.item.Item;
 import net.minecraft.item.PlaceableOnWaterItem;
@@ -13,10 +14,7 @@ import net.minecraft.registry.Registry;
 import net.minecraft.sound.BlockSoundGroup;
 import net.minecraft.util.Identifier;
 import sanguinae.Sanguinae;
-import sanguinae.block.custom.CharredVines;
-import sanguinae.block.custom.CharredVinesBlock;
-import sanguinae.block.custom.CharredVinesPlantBlock;
-import sanguinae.block.custom.ModPaneBlock;
+import sanguinae.block.custom.*;
 import sanguinae.world.tree.ModSaplingGenerator;
 
 public class ModBlocks {
@@ -98,6 +96,54 @@ public class ModBlocks {
             new CharredVinesPlantBlock(AbstractBlock.Settings.copy(Blocks.CAVE_VINES_PLANT)
                     .luminance(CharredVines.getLuminanceSupplier(10))
                     .sounds(BlockSoundGroup.CAVE_VINES)));
+
+    public static final Block CRIMSON_WISTERIA_SIGN = registerBlockWithoutBlockItem("crimson_wisteria_sign",
+            new TerraformSignBlock(Identifier.of(Sanguinae.MOD_ID, "entity/signs/crimson_wisteria"), AbstractBlock.Settings.copy(Blocks.SPRUCE_SIGN)));
+    public static final Block CRIMSON_WISTERIA_WALL_SIGN = registerBlockWithoutBlockItem("crimson_wisteria_wall_sign",
+            new TerraformWallSignBlock(Identifier.of(Sanguinae.MOD_ID, "entity/signs/crimson_wisteria"), AbstractBlock.Settings.copy(Blocks.SPRUCE_WALL_SIGN)));
+    public static final Block CRIMSON_WISTERIA_HANGING_SIGN = registerBlockWithoutBlockItem("crimson_wisteria_hanging_sign",
+            new TerraformHangingSignBlock(Identifier.of(Sanguinae.MOD_ID, "entity/signs/hanging/crimson_wisteria"), Identifier.of(Sanguinae.MOD_ID, "textures/gui/hanging_signs/crimson_wisteria"), AbstractBlock.Settings.copy(Blocks.SPRUCE_HANGING_SIGN)));
+    public static final Block CRIMSON_WISTERIA_HANGING_WALL_SIGN = registerBlockWithoutBlockItem("crimson_wisteria_hanging_wall_sign",
+            new TerraformWallHangingSignBlock(Identifier.of(Sanguinae.MOD_ID, "entity/signs/hanging/crimson_wisteria"), Identifier.of(Sanguinae.MOD_ID, "textures/gui/hanging_signs/crimson_wisteria"), AbstractBlock.Settings.copy(Blocks.SPRUCE_WALL_HANGING_SIGN)));
+
+    public static final Block CRIMSON_WISTERIA_PLANKS = registerBlock("crimson_wisteria_planks",
+            new Block(AbstractBlock.Settings.copy(Blocks.OAK_PLANKS)));
+    public static final Block CRIMSON_WISTERIA_STAIRS = registerBlock("crimson_wisteria_stairs",
+            new StairsBlock(ModBlocks.CRIMSON_WISTERIA_PLANKS.getDefaultState(), AbstractBlock.Settings.copy(Blocks.OAK_STAIRS)));
+    public static final Block CRIMSON_WISTERIA_SLAB = registerBlock("crimson_wisteria_slab",
+            new SlabBlock(AbstractBlock.Settings.copy(Blocks.OAK_SLAB)));
+    public static final Block CRIMSON_WISTERIA_BUTTON = registerBlock("crimson_wisteria_button",
+            new ButtonBlock(BlockSetType.OAK, 10, AbstractBlock.Settings.copy(Blocks.OAK_BUTTON)));
+    public static final Block CRIMSON_WISTERIA_PRESSURE_PLATE = registerBlock("crimson_wisteria_pressure_plate",
+            new PressurePlateBlock(BlockSetType.OAK, AbstractBlock.Settings.copy(Blocks.OAK_PRESSURE_PLATE)));
+    public static final Block CRIMSON_WISTERIA_FENCE = registerBlock("crimson_wisteria_fence",
+            new FenceBlock(AbstractBlock.Settings.copy(Blocks.OAK_FENCE)));
+    public static final Block CRIMSON_WISTERIA_FENCE_GATE = registerBlock("crimson_wisteria_fence_gate",
+            new FenceGateBlock(WoodType.OAK, AbstractBlock.Settings.copy(Blocks.OAK_FENCE_GATE)));
+    public static final Block CRIMSON_WISTERIA_DOOR = registerBlock("crimson_wisteria_door",
+            new DoorBlock(BlockSetType.OAK, AbstractBlock.Settings.copy(Blocks.OAK_DOOR)));
+    public static final Block CRIMSON_WISTERIA_TRAPDOOR = registerBlock("crimson_wisteria_trapdoor",
+            new TrapdoorBlock(BlockSetType.OAK, AbstractBlock.Settings.copy(Blocks.OAK_TRAPDOOR)));
+    public static final Block CRIMSON_WISTERIA_LOG = registerBlock("crimson_wisteria_log",
+            new PillarBlock(AbstractBlock.Settings.copy(Blocks.OAK_LOG)));
+    public static final Block CRIMSON_WISTERIA_WOOD = registerBlock("crimson_wisteria_wood",
+            new PillarBlock(AbstractBlock.Settings.copy(Blocks.OAK_WOOD)));
+    public static final Block STRIPPED_CRIMSON_WISTERIA_LOG = registerBlock("stripped_crimson_wisteria_log",
+            new PillarBlock(AbstractBlock.Settings.copy(Blocks.STRIPPED_OAK_LOG)));
+    public static final Block STRIPPED_CRIMSON_WISTERIA_WOOD = registerBlock("stripped_crimson_wisteria_wood",
+            new PillarBlock(AbstractBlock.Settings.copy(Blocks.STRIPPED_OAK_WOOD)));
+    public static final Block CRIMSON_WISTERIA_LEAVES = registerBlock("crimson_wisteria_leaves",
+            new Block(AbstractBlock.Settings.copy(Blocks.OAK_LEAVES)));
+    public static final Block CRIMSON_WISTERIA_SAPLING  = registerBlock("crimson_wisteria_sapling",
+            new SaplingBlock(ModSaplingGenerator.CRIMSON_WISTERIA, AbstractBlock.Settings.copy(Blocks.OAK_SAPLING)));
+
+    public static final Block CRIMSON_WISTERIA_VINE_HEAD = registerBlockWithoutBlockItem("crimson_wisteria_vine_head",
+            new ModCrimsonWisteriaVineHead(AbstractBlock.Settings.create().mapColor(MapColor.DARK_AQUA).ticksRandomly().noCollision().breakInstantly()
+                    .luminance(state -> 3).sounds(BlockSoundGroup.CAVE_VINES).pistonBehavior(PistonBehavior.DESTROY)));
+
+    public static final Block CRIMSON_WISTERIA_VINE_BODY = registerBlockWithoutBlockItem("crimson_wisteria_vine_body",
+            new ModCrimsonWisteriaVineBody(AbstractBlock.Settings.create().mapColor(MapColor.DARK_AQUA).noCollision().breakInstantly()
+                    .luminance(state -> 3).sounds(BlockSoundGroup.CAVE_VINES).pistonBehavior(PistonBehavior.DESTROY)));
 
     public static final Block GLOOMLIGHT = registerBlock("gloomlight",
             new Block(AbstractBlock.Settings.copy(Blocks.SHROOMLIGHT).luminance(state -> 15).sounds(BlockSoundGroup.SHROOMLIGHT)));

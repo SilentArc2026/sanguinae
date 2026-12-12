@@ -21,13 +21,18 @@ public class ModItemTagProvider extends FabricTagProvider.ItemTagProvider {
     protected void configure(RegistryWrapper.WrapperLookup lookup) {
         // --- Wood & Blocks ---
         getOrCreateTagBuilder(ItemTags.PLANKS)
-                .add(ModBlocks.CHARRED_PLANKS.asItem());
+                .add(ModBlocks.CHARRED_PLANKS.asItem(), ModBlocks.CRIMSON_WISTERIA_PLANKS.asItem());
         getOrCreateTagBuilder(ItemTags.LOGS_THAT_BURN)
                 .add(ModBlocks.CHARRED_LOG.asItem(), ModBlocks.STRIPPED_CHARRED_LOG.asItem(),
-                        ModBlocks.CHARRED_WOOD.asItem(), ModBlocks.STRIPPED_CHARRED_WOOD.asItem());
+                        ModBlocks.CHARRED_WOOD.asItem(), ModBlocks.STRIPPED_CHARRED_WOOD.asItem(),
+                        ModBlocks.CRIMSON_WISTERIA_LOG.asItem(), ModBlocks.STRIPPED_CRIMSON_WISTERIA_LOG.asItem(),
+                        ModBlocks.CRIMSON_WISTERIA_WOOD.asItem(), ModBlocks.STRIPPED_CRIMSON_WISTERIA_WOOD.asItem());
         getOrCreateTagBuilder(ModTags.Items.CHARRED_LOGS)
                 .add(ModBlocks.CHARRED_LOG.asItem(), ModBlocks.CHARRED_WOOD.asItem(),
                         ModBlocks.STRIPPED_CHARRED_LOG.asItem(), ModBlocks.STRIPPED_CHARRED_WOOD.asItem());
+        getOrCreateTagBuilder(ModTags.Items.CRIMSON_WISTERIA_LOGS)
+                .add(ModBlocks.CRIMSON_WISTERIA_LOG.asItem(), ModBlocks.STRIPPED_CRIMSON_WISTERIA_LOG.asItem(),
+                        ModBlocks.CRIMSON_WISTERIA_WOOD.asItem(), ModBlocks.STRIPPED_CRIMSON_WISTERIA_WOOD.asItem());
 
         // --- Tool Type Tags (1.21.1) ---
         getOrCreateTagBuilder(ItemTags.SWORDS)
